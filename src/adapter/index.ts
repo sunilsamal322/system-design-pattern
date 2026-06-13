@@ -1,5 +1,5 @@
 import { PaymentService } from "./PaymentService";
-import { PayUAdapter } from "./PayuAdapter";
+import { PayUAdapter } from "./PayUAdapter";
 
 const payu = new PayUGateway();
 
